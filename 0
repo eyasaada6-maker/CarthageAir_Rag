@@ -1,0 +1,16 @@
+=== VOLS FUTURS TUNIS - PARIS ===
+{'id': 103, 'numero': 'CT100', 'date_depart': '2026-11-22', 'heure_depart': '07:15', 'statut': 'prévu', 'places_restantes': 54}
+{'id': 104, 'numero': 'CT102', 'date_depart': '2026-11-22', 'heure_depart': '09:00', 'statut': 'prévu', 'places_restantes': 3}
+{'id': 105, 'numero': 'CT104', 'date_depart': '2026-11-22', 'heure_depart': '11:30', 'statut': 'prévu', 'places_restantes': 105}
+{'id': 106, 'numero': 'CT106', 'date_depart': '2026-11-22', 'heure_depart': '16:45', 'statut': 'prévu', 'places_restantes': 102}
+{'id': 137, 'numero': 'CT100', 'date_depart': '2026-11-23', 'heure_depart': '07:15', 'statut': 'prévu', 'places_restantes': 12}
+{'id': 138, 'numero': 'CT102', 'date_depart': '2026-11-23', 'heure_depart': '09:00', 'statut': 'prévu', 'places_restantes': 23}
+{'id': 140, 'numero': 'CT106', 'date_depart': '2026-11-23', 'heure_depart': '16:45', 'statut': 'prévu', 'places_restantes': 41}
+{'id': 141, 'numero': 'CT108', 'date_depart': '2026-11-23', 'heure_depart': '18:10', 'statut': 'prévu', 'places_restantes': 37}
+{'id': 171, 'numero': 'CT100', 'date_depart': '2026-11-24', 'heure_depart': '07:15', 'statut': 'prévu', 'places_restantes': 18}
+{'id': 172, 'numero': 'CT102', 'date_depart': '2026-11-24', 'heure_depart': '09:00', 'statut': 'prévu', 'places_restantes': 9}
+{'id': 173, 'numero': 'CT104', 'date_depart': '2026-11-24', 'heure_depart': '11:30', 'statut': 'prévu', 'places_restantes': 27}
+{'id': 174, 'numero': 'CT106', 'date_depart': '2026-11-24', 'heure_depart': '16:45', 'statut': 'prévu', 'places_restantes': 35}
+{'id': 205, 'numero': 'CT100', 'date_depart': '2026-11-25', 'heure_depart': '07:15', 'statut': 'prévu', 'places_restantes': 13}
+{'id': 206, 'numero': 'CT102', 'date_depart': '2026-11-25', 'heure_depart': '09:00', 'statut': 'prévu', 'places_restantes': 70}
+{'id': 207, 'numero': 'CT104', 'date_depart': '2026-11-25', 'heure_depart': '11:30', 'statut': 'prévu', 'places_restantes': 95}

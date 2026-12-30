@@ -1,0 +1,35 @@
+
+# Environnement Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Variables d'environnement et secrets
+.env
+.env.*
+!.env.example
+
+# Bases de données
+*.sqlite
+*.sqlite3
+*.db
+
+# ChromaDB
+chroma_db/
+chroma/
+data/chroma/
+
+# Fichiers temporaires
+*.log
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# Système
+.DS_Store
+Thumbs.db
